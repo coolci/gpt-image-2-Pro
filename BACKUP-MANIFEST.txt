@@ -1,0 +1,10 @@
+backup_name=cdn-ddnsing-source-non-cloud-clean-20260512-083444
+created_at=2026-05-12T08:34:44+00:00
+source=/srv/gpt_image_playground
+purpose=cdn.ddnsing.com source backup; non-cloud source tree, excluding .git/node_modules/dist/cache/logs
+git_remote=https://github.com/CookSleep/gpt_image_playground.git
+git_head=db9d101f4c32a18b2355d9e938d441c932611caa
+git_status_short_begin
+ M .env.local
+ M src/lib/apiProfiles.ts
+git_status_short_end
